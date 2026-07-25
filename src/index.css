@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  /* Arcade Color Palette */
+  --color-cabinet: #241B4E;
+  --color-screen: #FFFBF2;
+  --color-ink: #1C1730;
+  --color-muted: #6B6580;
+  --color-lavender: #EDE7FB;
+  --color-spotlight: #FFCF54;
+  --color-spotlight-soft: #FFF3C4;
+  --color-userinput: #6B4FD6;
+  --color-success-bg: #DFF7E6;
+  --color-success-text: #1F9D55;
+  --color-error-bg: #FFE1E4;
+  --color-error-text: #E23B4E;
+  --color-validate: #1D9BB8;
+  --color-check: #FFC24B;
+
+  /* Typography */
+  --font-display: "Bungee", cursive;
+  --font-heading: "Baloo 2", sans-serif;
+  --font-body: "Nunito", sans-serif;
+
+  /* Arcade Button Shadows */
+  --shadow-pop: 4px 4px 0px 0px #1C1730;
+  --shadow-pop-lg: 6px 6px 0px 0px #1C1730;
+  --shadow-dome: inset 0 2px 0 rgba(255, 255, 255, 0.35);
+
+  /* Custom Gradient for Auto-Solve Button */
+  --background-image-solve-gradient: linear-gradient(to right, #8452F0, #C752E8);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-cabinet);
+}
